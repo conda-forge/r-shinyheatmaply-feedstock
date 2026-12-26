@@ -3,7 +3,7 @@
 
 package:
   name: r-shinyheatmaply
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0416b64aa4f9f45e00be46cb43250b1da414f95cc03178855778a6b5773becd8
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
